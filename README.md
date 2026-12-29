@@ -2,8 +2,6 @@
 
 Unofficial fan mod for **Cake Bash** (PC, Steam). It turns the 4-player couch game into a **local party for up to 10 players**, with **team battles**, 6 new modes and 3 new cakes.
 
-![Team Strawberry wins a 5 vs 5 team battle](images/team-win.jpg)
-
 *[Português abaixo](#português)*
 
 > **You need an original Steam copy of Cake Bash.** This is not the game: it is a Windows installer (`.exe`) that adds the mod to the Steam game already on your PC.
@@ -29,8 +27,6 @@ Windows may show a blue "unknown publisher" warning because the file is not sign
 3. With 6 or more players, cakes and items shrink together so stages feel roomier. Up to 5 players keep the original size.
 4. The original games are adjusted for bigger groups: two sprinkle drops, more fruit, two caterpillars and more ice cream scoops.
 
-![Cake select with 10 plates and the new cakes](images/select-10.jpg)
-
 ### Team battles
 
 - Two teams, **Strawberry vs Blueberry**, up to 5 vs 5. The draw puts people first, so bots fill both sides evenly.
@@ -39,8 +35,6 @@ Windows may show a blue "unknown publisher" warning because the file is not sign
 - Works in the pink modes, original and new. Each tournament draws at least one team round, and in single matches you can switch teams on in the recipe screen.
 
 ### 6 new modes
-
-![Map voting with the new Chef Chase mode](images/vote-chef-chase.jpg)
 
 5. **Paint It All** (pink, any map). Hold attack to fill your piping bag, then release to shoot icing over the floor. Hit the others to stun them. Whoever covers the most floor wins.
 6. **Hot Potato** (pink, any map). Hot coals covered in gum stick to anyone who gets close. Throw yours at somebody else, because the time adds up: ten seconds and you're toast. Last cake standing wins.
