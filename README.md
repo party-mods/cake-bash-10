@@ -1,4 +1,4 @@
-# Cake Bash 10
+# Cake Bash: Local Co-op 10 + 6 New Modes
 
 Unofficial fan mod for **Cake Bash** (PC, Steam). It turns the 4-player couch game into a **local party for up to 10 players**, with 6 new modes and 3 new cakes.
 
