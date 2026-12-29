@@ -16,7 +16,7 @@ Unofficial fan mod for **Cake Bash** (PC, Steam). It turns the 4-player couch ga
 
 The installer patches the game files **already on your PC** and keeps a backup. It does not contain the game's code. To go back, run it again and click **Uninstall**.
 
-Windows may show a blue "unknown publisher" warning because the file is not signed: *More info > Run anyway*.
+Windows may show a blue "unknown publisher" warning because the file is not signed: *More info > Run anyway*. The source code is in this repository.
 
 ## What's in it
 
@@ -55,6 +55,10 @@ Edit `CakeBash10.txt` in the game folder (players, teams, sizes, music sync, lan
 - Made for local play. Online play is not supported with the mod.
 - A Steam update or *Verify integrity* removes it. Run the installer again.
 - If something breaks, open an issue and attach `CakeBash10_registro.txt` from the game folder.
+
+## Contributing
+
+The code is open and changes are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits and rights
 
@@ -105,3 +109,7 @@ Para tirar, abra de novo e clique em **Remover o mod**. Se o Windows avisar que 
 14. Português e inglês, conforme o idioma do jogo.
 
 As opções ficam em `CakeBash10.txt`, na pasta do jogo.
+
+## Quer ajudar?
+
+O código é aberto. Veja como em [CONTRIBUTING.md](CONTRIBUTING.md). Pode escrever em português.

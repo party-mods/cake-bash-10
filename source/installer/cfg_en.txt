@@ -1,0 +1,27 @@
+# Cake Bash 10 - options (close the game before editing)
+# language: auto (Portuguese if the game is in Portuguese, English otherwise), en or pt
+language=auto
+# players: 4 to 10
+players=10
+# teams: tournament (some of the pink rounds of each tournament), always or never
+teams=tournament
+# unlock_all: yes (all cakes, skins, maps and modes available) or no
+unlock_all=yes
+# more_space: yes (with 6+ players cakes and items get smaller, so stages feel roomier) or no
+more_space=yes
+# map_size: how much bigger pink stages feel with 6+ players, in % (0 to 100, 0 = original size)
+map_size=50
+# pigeon_boss: yes (extra boss round in every tournament) or no
+pigeon_boss=yes
+# original_wasps: yes also brings back the original purple wasp game
+original_wasps=no
+# paint_items: yes makes lollipops and other items drop in Paint It All
+paint_items=no
+# paint_walking: yes makes walking paint the floor too in Paint It All
+paint_walking=no
+# Kitchen Beat, in milliseconds. beat_delay: if music and picture are out of sync
+beat_delay=0
+# beat_image: sound before the cut? raise it. Cut before the sound? lower it
+beat_image=55
+# xinput: 0 or 1. Try 1 only if your controllers are not detected
+xinput=0

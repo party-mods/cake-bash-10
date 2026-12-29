@@ -1,0 +1,33 @@
+# Mod Cake Bash 10
+# jogadores: 4 a 10
+jogadores=10
+# xinput: 0 ou 1
+xinput=0
+# equipes: torneio (de uma ate a metade das partidas rosas de cada torneio), sempre (toda partida) ou nunca
+equipes=torneio
+
+# liberar: sim (doces, visuais, mapas e modos abertos) ou nao
+liberar=sim
+# espaco: sim (com 6 ou mais os doces encolhem e a fase fica mais folgada) ou nao
+espaco=sim
+# mapa: quanto a fase fica maior nos modos rosa com 6 ou mais jogadores, em % (0 a 100; 0 = tamanho original)
+mapa=50
+
+# ritmo_atraso: em milesimos de segundo, se a musica e a imagem estiverem desencontradas (o jogo tambem se ajusta sozinho)
+ritmo_atraso=0
+# ritmo_imagem: quanto o desenho anda na frente do som, em milesimos. Som antes do corte: aumente. Corte antes do som: diminua
+ritmo_imagem=55
+
+# chefao: sim (o Pombo Chefao e sempre a rodada do meio do torneio) ou nao
+chefao=sim
+
+# pinta_itens: nao (so tinta e socos) ou sim (caem pirulitos e coisas de arremessar no Pinta Tudo)
+pinta_itens=nao
+# vespas_original: nao (fica so a Rainha das Vespas) ou sim (volta tambem o mini jogo roxo)
+vespas_original=nao
+
+# Pinta Tudo: andar tambem pinta? (sim ou nao)
+pinta_andando=nao
+
+# idioma: auto (segue o jogo), pt ou en
+idioma=auto
