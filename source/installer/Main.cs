@@ -13,7 +13,7 @@ using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Cake Bash 10 installer")]
 [assembly: AssemblyDescription("Unofficial fan mod for Cake Bash")]
-[assembly: AssemblyVersion("0.89.0.0")]
+[assembly: AssemblyVersion("0.90.0.0")]
 
 // The installer never carries the game's code: it patches the DLLs of the copy installed on this PC.
 static class Nucleo

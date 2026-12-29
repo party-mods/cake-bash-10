@@ -33,7 +33,7 @@ public static class CB10Pecas
     static void Idioma()
     {
         bool pt = CB10.Portugues;
-        if (!pt && !leuIngles) { leuIngles = lendoIngles = true; try { Ler("ingles.dat"); Ler("ingles2.dat"); } catch (Exception e) { CB10.Aviso("ingles.dat: " + e.Message); } lendoIngles = false; }
+        if (!pt && !leuIngles) { leuIngles = lendoIngles = true; try { Ler("ingles.dat"); Ler("ingles2.dat"); Ler("ingles3.dat"); } catch (Exception e) { CB10.Aviso("ingles.dat: " + e.Message); } lendoIngles = false; }
         foreach (var x in letrasEn) { Texture2D o; if (letrasPt.TryGetValue(x.Key, out o)) tex[x.Key] = pt ? o : x.Value; }
     }
     public static void Carregar()
@@ -66,7 +66,7 @@ public static class CB10Pecas
                 t.anisoLevel = 4;
                 UnityEngine.Object.DontDestroyOnLoad(t);
                 if (lendoIngles) { letrasEn[nome] = t; continue; }
-                if (nome.StartsWith("t_") || nome.StartsWith("d_") || nome.StartsWith("eq_")) letrasPt[nome] = t;
+                if (nome.StartsWith("t_") || nome.StartsWith("d_") || nome.StartsWith("eq_") || nome == "ph_moldura" || nome == "cartao") letrasPt[nome] = t;
                 tex[nome] = t;
             }
             for (int n = Int(s); n > 0; n--)

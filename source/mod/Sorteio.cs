@@ -205,7 +205,7 @@ public class CB10Placar : MonoBehaviour
         for (int i = 0; i < 2; i++)
         {
             float lado = i == 0 ? -1 : 1; salto[i] = Mathf.Max(0, salto[i] - dt * 4); cresce[i] += ((CB10Times.lider == i ? 1.08f : 1) - cresce[i]) * (1 - Mathf.Exp(-dt * 8));
-            float e = z * cresce[i] * s, x = lado * .545f * z, y = .885f + .25f * (1 - s), h = (visto[i] > 999 ? .090f : .112f) * e * (1 + .22f * Mathf.Sin(salto[i] * 3.1416f));
+            float e = z * cresce[i] * s, x = lado * .545f * z, y = .885f + .25f * (1 - s), h = (visto[i] > 999 ? .078f : visto[i] > 99 ? .096f : .112f) * e * (1 + .22f * Mathf.Sin(salto[i] * 3.1416f));
             tela.Por(ficha[i], x, y, .66f * e, .192f * e); tela.Por(num[i], x - lado * .185f * e, y + (vivos ? .016f * e : 0), h, h);
             float g = vivos ? e : 0; tela.Por(tag[i], x - lado * .185f * e, y - .040f * e, .110f * g, .034f * g);
         }
@@ -248,14 +248,14 @@ public class CB10Final : MonoBehaviour
             bool g = i == venceu; float e = (g ? 1 : .80f) * z, y = (g ? .485f : .312f) * z, ent = (1 - Pulo((t - (g ? .5f : .7f)) / .45f)) * -1.8f * z;
             float bate = g && t > 2.6f ? .03f * Mathf.Sin((t - 2.6f) * 3.2f) * Mathf.Exp(-(t - 2.6f) * .25f) : 0; e *= 1 + bate;
             float x = esq + ent; tela.Por(faixa[i], x + .70f * e, y, 1.40f * e, .21f * e);
-            var L = gente[i]; float passo = Mathf.Min(.130f, .64f / Mathf.Max(1, L.Count));
+            var L = gente[i]; float passo = Mathf.Min(.130f, .60f / Mathf.Max(1, L.Count));
             for (int k = 0; k < L.Count; k++)
             {
                 float a = Pulo((t - .8f - k * .07f) / .3f), d = Mathf.Min(.130f, passo * 1.02f) * e * a, px = x + (.545f + passo * (k + .5f)) * e, py = y + (g ? .012f * Mathf.Abs(Mathf.Sin(t * 4 + k * .7f)) * e : 0);
                 if (L[k].rosto != null) tela.Por(L[k].rosto, px, py, d, d);
             }
             int v = vivos ? fim[i] : Mathf.RoundToInt(fim[i] * sobe); if (v != visto[i]) { visto[i] = v; CB10Cartao.Escrever(malha[i], v.ToString()); }
-            float n = Pulo((t - .9f) / .3f) * e, h = (v > 999 ? .080f : .115f) * n; tela.Por(num[i], x + 1.250f * e, y + (vivos ? .018f * e : 0), h, h);
+            float n = Pulo((t - .9f) / .3f) * e, h = (v > 999 ? .066f : v > 99 ? .086f : .115f) * n; tela.Por(num[i], x + 1.250f * e, y + (vivos ? .018f * e : 0), h, h);
             tela.Por(tag[i], x + 1.250f * e, y - .046f * e, vivos ? .125f * n : 0, .039f * n);
         }
     }
