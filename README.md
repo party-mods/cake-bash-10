@@ -2,6 +2,8 @@
 
 Unofficial fan mod for **Cake Bash** (PC, Steam). It turns the 4-player couch game into a **local party for up to 10 players**, with **team battles**, 6 new modes and 3 new cakes.
 
+![Ten cakes ready to bash, including the new Brigadeiro, Flan and Swiss Roll](images/ten-players.jpg)
+
 *[Português abaixo](#português)*
 
 > **You need an original Steam copy of Cake Bash.** This is not the game: it is a Windows installer (`.exe`) that adds the mod to the Steam game already on your PC.
@@ -29,12 +31,23 @@ Windows may show a blue "unknown publisher" warning because the file is not sign
 
 ### Team battles
 
+![Strawberry vs Blueberry, 5 vs 5](images/team-battle.jpg)
+
 - Two teams, **Strawberry vs Blueberry**, up to 5 vs 5. The draw puts people first, so bots fill both sides evenly.
 - **No friendly fire:** teammates can't hurt each other, and the team scores together. Scoring is balanced when teams have different sizes.
 - Every cake gets a ring in its team colour, and the whole winning team celebrates on the plate.
 - Works in the pink modes, original and new. Each tournament draws at least one team round, and in single matches you can switch teams on in the recipe screen.
 
 ### 6 new modes
+
+| | |
+|:---:|:---:|
+| **Paint It All** | **Hot Potato** |
+| ![Paint It All](images/paint-it-all.jpg) | ![Hot Potato](images/hot-potato.jpg) |
+| **Wasp Queen** | **Pigeon Boss** |
+| ![Wasp Queen](images/wasp-queen.jpg) | ![Pigeon Boss](images/pigeon-boss.jpg) |
+| **Chef Chase** | **Kitchen Beat** |
+| ![Chef Chase](images/chef-chase.jpg) | ![Kitchen Beat](images/kitchen-beat.jpg) |
 
 5. **Paint It All** (pink, any map). Hold attack to fill your piping bag, then release to shoot icing over the floor. Hit the others to stun them. Whoever covers the most floor wins.
 6. **Hot Potato** (pink, any map). Hot coals covered in gum stick to anyone who gets close. Throw yours at somebody else, because the time adds up: ten seconds and you're toast. Last cake standing wins.
