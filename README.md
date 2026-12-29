@@ -16,7 +16,7 @@ Unofficial fan mod for **Cake Bash** (PC, Steam). It turns the 4-player couch ga
 
 The installer patches the game files **already on your PC** and keeps a backup. It does not contain the game's code. To go back, run it again and click **Uninstall**.
 
-Windows may show a blue "unknown publisher" warning because the file is not signed: *More info > Run anyway*. The source code is in this repository.
+Windows may show a blue "unknown publisher" warning because the file is not signed: *More info > Run anyway*.
 
 ## What's in it
 
