@@ -1,6 +1,8 @@
 # Cake Bash: Local Co-op 10 + 6 New Modes
 
-Unofficial fan mod for **Cake Bash** (PC, Steam). It turns the 4-player couch game into a **local party for up to 10 players**, with 6 new modes and 3 new cakes.
+Unofficial fan mod for **Cake Bash** (PC, Steam). It turns the 4-player couch game into a **local party for up to 10 players**, with **team battles**, 6 new modes and 3 new cakes.
+
+![Team Strawberry wins a 5 vs 5 team battle](images/team-win.jpg)
 
 *[Português abaixo](#português)*
 
@@ -27,7 +29,18 @@ Windows may show a blue "unknown publisher" warning because the file is not sign
 3. With 6 or more players, cakes and items shrink together so stages feel roomier. Up to 5 players keep the original size.
 4. The original games are adjusted for bigger groups: two sprinkle drops, more fruit, two caterpillars and more ice cream scoops.
 
+![Cake select with 10 plates and the new cakes](images/select-10.jpg)
+
+### Team battles
+
+- Two teams, **Strawberry vs Blueberry**, up to 5 vs 5. The draw puts people first, so bots fill both sides evenly.
+- **No friendly fire:** teammates can't hurt each other, and the team scores together. Scoring is balanced when teams have different sizes.
+- Every cake gets a ring in its team colour, and the whole winning team celebrates on the plate.
+- Works in the pink modes, original and new. Each tournament draws at least one team round, and in single matches you can switch teams on in the recipe screen.
+
 ### 6 new modes
+
+![Map voting with the new Chef Chase mode](images/vote-chef-chase.jpg)
 
 5. **Paint It All** (pink, any map). Hold attack to fill your piping bag, then release to shoot icing over the floor. Hit the others to stun them. Whoever covers the most floor wins.
 6. **Hot Potato** (pink, any map). Hot coals covered in gum stick to anyone who gets close. Throw yours at somebody else, because the time adds up: ten seconds and you're toast. Last cake standing wins.
@@ -42,9 +55,8 @@ Windows may show a blue "unknown publisher" warning because the file is not sign
     - **Brigadeiro:** Brigadeiro, Sprinkles, Coconut Kiss, Pink Brigadeiro, Royal Brigadeiro, Ladybug, Batgadeiro
     - **Flan:** Flan, Chocolate, Coconut & Açaí, Strawberry, Sundae Flan, Meow Flan, Frankenflan
     - **Swiss Roll:** Swiss Roll, Chocolate, Matcha, Red Velvet, Yule Roll, Snail Roll, Pumpkin Roll
-12. **Teams** in the pink modes, in some tournament rounds or switched on in the recipe screen.
-13. **Tournament:** an extra boss round before the final, a bigger shop, and a final that introduces every player.
-14. **English and Portuguese.** Portuguese if the game is in Portuguese, English for any other language.
+12. **Tournament:** an extra boss round before the final, a bigger shop, and a final that introduces every player.
+13. **English and Portuguese.** Portuguese if the game is in Portuguese, English for any other language.
 
 ## Options
 
@@ -68,7 +80,7 @@ Cake Bash, its characters and art belong to High Tea Frog. Some of the mod's mod
 
 # Português
 
-Mod de fã, não oficial, para o **Cake Bash** (PC, Steam): **até 10 jogadores no mesmo PC**, 6 modos novos e 3 doces novos. É gratuito e deve continuar assim.
+Mod de fã, não oficial, para o **Cake Bash** (PC, Steam): **até 10 jogadores no mesmo PC**, **batalha em equipes**, 6 modos novos e 3 doces novos. É gratuito e deve continuar assim.
 
 > **É preciso ter uma cópia original do Cake Bash na Steam.** Isto não é o jogo: é um executável do Windows (`.exe`) que instala o mod no jogo da Steam que já está no seu PC.
 
@@ -89,6 +101,13 @@ Para tirar, abra de novo e clique em **Remover o mod**. Se o Windows avisar que 
 3. Com 6 ou mais, doces e objetos encolhem juntos e a fase fica mais folgada. Até 5, o tamanho é o original.
 4. Modos originais ajustados para muita gente.
 
+### Batalha em equipes
+
+- Dois times, **Morango contra Mirtilo**, até 5 contra 5. O sorteio divide as pessoas primeiro e os bots completam os dois lados.
+- **Sem fogo amigo:** colegas não se machucam e o time pontua junto. Com times de tamanhos diferentes, a conta é equilibrada.
+- Cada doce ganha um anel na cor do time, e o time vencedor inteiro comemora no prato.
+- Vale nos modos rosa, originais e novos. Todo torneio sorteia pelo menos uma rodada em equipes, e nas partidas avulsas dá para ligar as equipes na tela de receita.
+
 ### 6 modos novos
 
 5. **Pinta Tudo** (rosa). Segure o ataque para encher o saco de confeiteiro e solte para disparar glacê. Vence quem pintar mais chão.
@@ -104,9 +123,8 @@ Para tirar, abra de novo e clique em **Remover o mod**. Se o Windows avisar que 
     - **Brigadeiro:** Brigadeiro, Granulado, Beijinho, Bicho-de-pé, Brigadeiro Real, Joaninha, Morcegueiro
     - **Pudim:** Pudim, Chocolate, Coco e Açaí, Morango, Pudim de Domingo, Pudim Miau, Frankpudim
     - **Rocambole:** Rocambole, Chocolate, Matcha, Red Velvet, Rocanatal, Caracambole, Rocabóbora
-12. Equipes nos modos rosa.
-13. Torneio com fase extra do chefão, loja maior e final que apresenta todos.
-14. Português e inglês, conforme o idioma do jogo.
+12. Torneio com fase extra do chefão, loja maior e final que apresenta todos.
+13. Português e inglês, conforme o idioma do jogo.
 
 As opções ficam em `CakeBash10.txt`, na pasta do jogo.
 
