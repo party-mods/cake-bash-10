@@ -28,6 +28,7 @@ Close the game and copy `bin/Release/netstandard2.0/CakeBash10.dll` to `CakeBash
 - `source/mod/Mod.cs`: 10 players, menus, cakes, new mode registration, options
 - `Pinta.cs` Paint It All, `Brasa.cs` Hot Potato, `Vespas.cs` Wasp Queen, `Pombao.cs` Pigeon Boss, `Fuga.cs` Chef Chase, `Ritmo.cs` Kitchen Beat
 - `Equipes.cs` teams, `Final.cs` tournament final, `Equilibrio.cs` changes to the original games
+- `source/languages/translations.txt`: every text in the 9 extra languages. Fixing a translation? Change it there and open a pull request, or just open an issue
 - `source/installer`: the installer and the patcher (`Patcher.cs`) that hooks the mod into the game
 
 Names and comments in the code are in Portuguese.

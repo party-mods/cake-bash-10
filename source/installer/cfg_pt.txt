@@ -29,5 +29,5 @@ vespas_original=nao
 # Pinta Tudo: andar tambem pinta? (sim ou nao)
 pinta_andando=nao
 
-# idioma: auto (segue o jogo), pt ou en
+# idioma: auto (segue o jogo), ou pt, en, fr, it, de, es, ja, ko, zh_cn, zh_tw, ru
 idioma=auto

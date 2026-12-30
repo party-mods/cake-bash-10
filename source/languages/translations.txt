@@ -1,0 +1,118 @@
+# Every text of the mod: English | Japanese | French | Italian | German | Spanish | Korean | Simplified Chinese | Russian | Traditional Chinese
+# [T] = game text (first column is the English). [I] = lettering drawn as images (first column is a name). \n = line break
+[T]
+Brigadeiro|ブリガデイロ|Brigadeiro|Brigadeiro|Brigadeiro|Brigadeiro|브리가데이로|巧克力球|Бригадейро|巧克力球
+Sprinkles|カラフルブリガデイロ|Vermicelles|Codette|Streusel|Fideos de colores|스프링클|彩糖球|Конфетти|彩糖球
+Coconut Kiss|ココナッツ・キス|Baiser coco|Bacio al cocco|Kokoskuss|Beso de coco|코코넛 키스|椰子之吻|Кокосовый поцелуй|椰子之吻
+Pink Brigadeiro|ピンク・ブリガデイロ|Brigadeiro rose|Brigadeiro rosa|Rosa Brigadeiro|Brigadeiro rosa|핑크 브리가데이로|粉红球|Розовый бригадейро|粉紅球
+Royal Brigadeiro|ロイヤル・ブリガデイロ|Brigadeiro royal|Brigadeiro reale|Königlicher Brigadeiro|Brigadeiro real|로열 브리가데이로|皇家巧克力球|Королевский бригадейро|皇家巧克力球
+Ladybug|テントウムシ|Coccinelle|Coccinella|Marienkäfer|Mariquita|무당벌레|小瓢虫|Божья коровка|小瓢蟲
+Batgadeiro|コウモリデイロ|Chauve-sourideiro|Pipistrelleiro|Fledermausdeiro|Murciégadeiro|박쥐가데이로|蝙蝠球|Мышгадейро|蝙蝠球
+Flan|プリン|Flan|Budino|Pudding|Flan|푸딩|布丁|Флан|布丁
+Chocolate|チョコレート|Chocolat|Cioccolato|Schokolade|Chocolate|초콜릿|巧克力|Шоколад|巧克力
+Coconut & Açaí|ココナッツ&アサイー|Coco et açaï|Cocco e açaí|Kokos & Açaí|Coco y açaí|코코넛 & 아사이|椰子与莓果|Кокос и асаи|椰子與莓果
+Strawberry|イチゴ|Fraise|Fragola|Erdbeere|Fresa|딸기|草莓|Клубника|草莓
+Sundae Flan|サンデープリン|Flan sundae|Budino sundae|Sonntagspudding|Flan dominguero|선데이 푸딩|圣代布丁|Воскресный флан|聖代布丁
+Meow Flan|ネコプリン|Flan miaou|Budino miao|Miau-Pudding|Flan miau|야옹 푸딩|猫咪布丁|Флан-мяу|貓咪布丁
+Frankenflan|フランケンプリン|Frankenflan|Frankenbudino|Frankenpudding|Frankenflan|프랑켄푸딩|科学怪丁|Франкенфлан|科學怪丁
+Swiss Roll|ロールケーキ|Gâteau roulé|Rotolo dolce|Biskuitrolle|Brazo de gitano|롤케이크|蛋糕卷|Рулет|蛋糕捲
+Matcha|抹茶|Matcha|Matcha|Matcha|Matcha|말차|抹茶|Матча|抹茶
+Red Velvet|レッドベルベット|Red velvet|Red velvet|Red Velvet|Red velvet|레드벨벳|红丝绒|Красный бархат|紅絲絨
+Yule Roll|クリスマスロール|Bûche de Noël|Tronchetto di Natale|Weihnachtsrolle|Tronco de Navidad|크리스마스 롤|圣诞卷|Рождественский рулет|聖誕捲
+Snail Roll|カタツムリロール|Roulé escargot|Rotolo chiocciola|Schneckenrolle|Brazo caracol|달팽이 롤|蜗牛卷|Рулет-улитка|蝸牛捲
+Pumpkin Roll|パンプキンロール|Roulé citrouille|Rotolo zucca|Kürbisrolle|Brazo calabaza|호박 롤|南瓜卷|Тыквенный рулет|南瓜捲
+Paint It All|ぜんぶぬっちゃえ！|Peins tout|Dipingi Tutto|Alles bunt|Píntalo todo|몽땅 칠하기|全部涂满|Закрась всё|全部塗滿
+Paint more floor than everyone else!|だれよりもたくさん床をぬろう！|Peins plus de sol que les autres !|Dipingi più pavimento degli altri!|Male mehr Boden an als alle anderen!|¡Pinta más suelo que los demás!|누구보다 바닥을 많이 칠하세요!|比谁涂的地板最多！|Закрась больше пола, чем другие!|比誰塗的地板最多！
+Paint it all!|ぬりまくれ！|Peins tout !|Dipingi tutto!|Male alles an!|¡Píntalo todo!|몽땅 칠하세요!|全部涂满！|Крась всё!|全部塗滿！
+Hot Potato|アツアツ・パニック|Patate chaude|Patata Bollente|Heiße Kartoffel|Patata caliente|뜨거운 감자|烫手山芋|Горячая картошка|燙手山芋
+Pass on the sticky coals before you burn!|こげる前に、くっつく炭をわたそう！|Refile le charbon collant avant de brûler !|Passa i carboni appiccicosi prima di bruciarti!|Gib die klebrige Kohle weiter, bevor du verbrennst!|¡Pasa el carbón pegajoso antes de quemarte!|타기 전에 끈적한 숯을 넘기세요!|在烤焦之前把粘人的炭传出去！|Передай липкий уголёк, пока не сгорел!|在烤焦之前把黏人的炭傳出去！
+Don't burn!|こげるな！|Ne brûle pas !|Non bruciarti!|Nicht verbrennen!|¡No te quemes!|타지 마세요!|别烤焦！|Не сгори!|別烤焦！
+Wasp Queen|女王バチ|Reine des guêpes|Regina delle Vespe|Wespenkönigin|Reina avispa|여왕 말벌|黄蜂女王|Королева ос|黃蜂女王
+Bash the wasps and take down the queen!|ハチをたたいて、女王をたおそう！|Frappe les guêpes et abats la reine !|Colpisci le vespe e abbatti la regina!|Klatsche die Wespen und besiege die Königin!|¡Dale a las avispas y derrota a la reina!|말벌을 때려잡고 여왕을 쓰러뜨리세요!|击掉黄蜂，打败女王！|Бей ос и одолей королеву!|擊倒黃蜂，打敗女王！
+Bash!|たたけ！|Frappe !|Colpisci!|Klatschen!|¡Dales!|때리세요!|开打！|Бей!|開打！
+Pigeon Boss|ハトのボス|Pigeon en chef|Piccione Boss|Taubenboss|Jefe Paloma|비둘기 대장|鸽子大王|Босс-голубь|鴿子大王
+Team up to beat the Pigeon Boss!|力を合わせてハトのボスをたおそう！|Unissez-vous contre le Pigeon en chef !|Unitevi per battere il Piccione Boss!|Besiegt gemeinsam den Taubenboss!|¡Uníos para derrotar al Jefe Paloma!|힘을 합쳐 비둘기 대장을 쓰러뜨리세요!|齐心协力打败鸽子大王！|Вместе одолейте Босса-голубя!|合力打敗鴿子大王！
+Team up!|力を合わせろ！|Unissez-vous !|Unitevi!|Zusammen!|¡Uníos!|힘을 합치세요!|一起上！|Все вместе!|一起上！
+Chef Chase|シェフから逃げろ！|Fuis le chef|Fuga dallo Chef|Kochjagd|Huye del chef|요리사 탈출|厨师来了|Побег от повара|廚師來了
+Run away from the hungry chef!|はらぺこシェフから逃げよう！|Échappe au chef affamé !|Scappa dallo chef affamato!|Lauf vor dem hungrigen Koch weg!|¡Escapa del chef hambriento!|배고픈 요리사에게서 도망치세요!|快逃离饥饿的厨师！|Убегай от голодного повара!|快逃離飢餓的廚師！
+Run!|走れ！|Cours !|Corri!|Lauf!|¡Corre!|뛰세요!|快跑！|Беги!|快跑！
+Kitchen Beat|リズムキッチン|Cuisine en rythme|Cucina a Ritmo|Küchenbeat|Cocina con ritmo|주방 리듬|厨房节拍|Кухня в ритме|廚房節拍
+Chop the food to the beat!|リズムに合わせて食べ物を切ろう！|Coupe la nourriture en rythme !|Taglia il cibo a ritmo!|Schneide das Essen im Takt!|¡Corta la comida al ritmo!|박자에 맞춰 음식을 자르세요!|跟着节拍切食物！|Руби еду в ритм!|跟著節拍切食物！
+Chop!|切れ！|Coupe !|Taglia!|Schneiden!|¡Corta!|자르세요!|开切！|Руби!|開切！
+Paint more floor than everyone else before time runs out!|時間内に、だれよりもたくさん床をぬろう！|Peins plus de sol que les autres avant la fin !|Dipingi più pavimento degli altri prima che scada il tempo!|Male mehr Boden an als alle anderen, bevor die Zeit abläuft!|¡Pinta más suelo que nadie antes de que acabe el tiempo!|시간이 끝나기 전에 바닥을 가장 많이 칠하세요!|在时间结束前，比谁涂的地板最多！|Закрась больше пола, чем другие, пока не вышло время!|在時間結束前，比誰塗的地板最多！
+Hold {#Attack#} to fill up, release to shoot|{#Attack#} 長押しでためて、放して発射|Maintiens {#Attack#} pour remplir, relâche pour tirer|Tieni premuto {#Attack#} per riempire, rilascia per sparare|Halte {#Attack#} zum Füllen, lass los zum Schießen|Mantén {#Attack#} para llenar y suelta para disparar|{#Attack#}을(를) 길게 눌러 채우고, 떼서 쏘세요|按住{#Attack#}装满，松开发射|Удерживай {#Attack#}, чтобы наполнить, отпусти для выстрела|長按 {#Attack#} 裝滿，放開發射
+Get rid of the coal! Last one not toasted wins.|炭を手放せ！ 最後までこげなかった人の勝ち。|Débarrasse-toi du charbon ! Le dernier non grillé gagne.|Liberati del carbone! Vince l'ultimo non tostato.|Werde die Kohle los! Wer zuletzt nicht geröstet ist, gewinnt.|¡Líbrate del carbón! Gana el último sin tostarse.|숯을 떼어내세요! 끝까지 타지 않으면 승리합니다.|甩掉炭火！最后没烤焦的获胜。|Избавься от уголька! Победит последний несгоревший.|甩掉炭火！最後沒烤焦的人獲勝。
+Hold {#Attack#} and release to throw|{#Attack#} を長押しして、放して投げよう|Maintiens {#Attack#} et relâche pour lancer|Tieni premuto {#Attack#} e rilascia per lanciare|Halte {#Attack#} und lass los, um zu werfen|Mantén {#Attack#} y suelta para lanzar|{#Attack#}을(를) 길게 눌렀다 떼서 던지세요|按住{#Attack#}再松开即可扔出|Удерживай {#Attack#} и отпусти, чтобы бросить|長按 {#Attack#} 再放開即可丟出
+Bash the wasps! The queen takes 3 hits and is worth more.|ハチをたたけ！ 女王は3回でたおせて、高得点だ。|Frappe les guêpes ! La reine encaisse 3 coups et rapporte plus.|Colpisci le vespe! La regina resiste a 3 colpi e vale di più.|Klatsche die Wespen! Die Königin hält 3 Treffer aus und zählt mehr.|¡Dale a las avispas! La reina aguanta 3 golpes y vale más.|말벌을 때려잡으세요! 여왕은 3번 맞아야 하고 점수가 더 높습니다.|击掉黄蜂！女王要打3下，得分更高。|Бей ос! Королева выдержит 3 удара и даёт больше очков.|擊倒黃蜂！女王要打 3 下，得分更高。
+Everyone together against the Pigeon Boss!|みんなでハトのボスに立ち向かおう！|Tous ensemble contre le Pigeon en chef !|Tutti insieme contro il Piccione Boss!|Alle zusammen gegen den Taubenboss!|¡Todos juntos contra el Jefe Paloma!|모두 함께 비둘기 대장에게 맞서세요!|大家一起对抗鸽子大王！|Все вместе против Босса-голубя!|大家一起對抗鴿子大王！
+{#Interact#} grab and throw      {#Attack#} hit|{#Interact#} 持つ・投げる      {#Attack#} たたく|{#Interact#} prendre et lancer      {#Attack#} frapper|{#Interact#} prendi e lancia      {#Attack#} colpisci|{#Interact#} greifen und werfen      {#Attack#} schlagen|{#Interact#} coger y lanzar      {#Attack#} golpear|{#Interact#} 들고 던지기      {#Attack#} 때리기|{#Interact#} 拿起和扔出      {#Attack#} 攻击|{#Interact#} взять и бросить      {#Attack#} ударить|{#Interact#} 拿起和丟出      {#Attack#} 攻擊
+Stay away from the chef's mouth! Last cake standing wins.|シェフの口に近づくな！ 最後に残ったお菓子の勝ち。|Loin de la bouche du chef ! Le dernier gâteau gagne.|Stai lontano dalla bocca dello chef! Vince l'ultimo dolce.|Weg vom Mund des Kochs! Das letzte Kuchenstück gewinnt.|¡Aléjate de la boca del chef! Gana la última tarta.|요리사의 입을 피하세요! 마지막까지 남은 케이크가 승리합니다.|远离厨师的嘴！最后剩下的蛋糕获胜。|Подальше от рта повара! Победит последний тортик.|遠離廚師的嘴！最後剩下的糕點獲勝。
+Keep running away from him!|止まらずに逃げ続けよう！|Continue de courir !|Continua a scappare!|Lauf immer weiter!|¡No dejes de correr!|멈추지 말고 도망치세요!|不停地跑，离他远点！|Беги от него без остановки!|不停地跑，離他遠點！
+Chop the food to the beat of the music!|音楽に合わせて食べ物を切ろう！|Coupe la nourriture au rythme de la musique !|Taglia il cibo a ritmo di musica!|Schneide das Essen im Takt der Musik!|¡Corta la comida al ritmo de la música!|음악 박자에 맞춰 음식을 자르세요!|跟着音乐的节拍切食物！|Руби еду в ритм музыки!|跟著音樂的節拍切食物！
+Press {#Attack#} to chop|{#Attack#} で切る|Appuie sur {#Attack#} pour couper|Premi {#Attack#} per tagliare|Drücke {#Attack#} zum Schneiden|Pulsa {#Attack#} para cortar|{#Attack#}을(를) 눌러 자르세요|按{#Attack#}切|Нажми {#Attack#}, чтобы рубить|按 {#Attack#} 切
+All together!|みんなで！|Tous ensemble !|Tutti insieme!|Alle zusammen!|¡Todos juntos!|다 함께!|大家一起！|Все вместе!|大家一起！
+Extra round: Boss!|追加ラウンド：ボス！|Manche bonus : boss !|Turno extra: boss!|Extrarunde: Boss!|Ronda extra: ¡jefe!|추가 라운드: 대장!|加赛：大王！|Доп. раунд: босс!|加賽：大王！
+{0}-way tie!|{0}人で引き分け！|Égalité à {0} !|Pareggio a {0}!|{0} Sieger, Gleichstand!|¡Empate a {0}!|{0}명 무승부!|{0}人平局！|Ничья: {0}!|{0} 人平手！
+Team Strawberry wins!|イチゴチームの勝ち！|L'équipe Fraise gagne !|Vince la squadra Fragola!|Team Erdbeere gewinnt!|¡Gana el equipo Fresa!|딸기 팀이 승리합니다!|草莓队获胜！|Победа команды «Клубника»!|草莓隊獲勝！
+Team Blueberry wins!|ブルーベリーチームの勝ち！|L'équipe Myrtille gagne !|Vince la squadra Mirtillo!|Team Blaubeere gewinnt!|¡Gana el equipo Arándano!|블루베리 팀이 승리합니다!|蓝莓队获胜！|Победа команды «Черника»!|藍莓隊獲勝！
+Teams: ON|チーム戦：オン|Équipes : OUI|Squadre: SÌ|Teams: AN|Equipos: SÍ|팀전: 켜기|组队：开|Команды: ВКЛ|組隊：開
+Teams: off|チーム戦：オフ|Équipes : non|Squadre: no|Teams: aus|Equipos: no|팀전: 끄기|组队：关|Команды: выкл|組隊：關
+Your team wins!|チームの勝利！|Votre équipe gagne !|Avete vinto!|Euer Team gewinnt!|¡Vuestro equipo gana!|여러분의 팀이 승리합니다!|你们赢了！|Ваша команда победила!|你們贏了！
+The pigeon wins this time...|今回はハトの勝ち…|Le pigeon gagne cette fois...|Stavolta vince il piccione...|Diesmal gewinnt die Taube ...|Esta vez gana la paloma...|이번에는 비둘기의 승리예요...|这次鸽子赢了...|На этот раз победил голубь...|這次鴿子贏了……
+Look alive, it's player number five!|元気いっぱい、プレイヤー5！|Prêt à vaincre, numéro cinq !|Con grande grinta, ecco il giocatore cinque!|Kommt auf flinken Strümpfen - Spieler 5!|Pega unos brincos, ¡es el jugador cinco!|오늘도 신나는, 플레이어 5예요!|活力满满，当属五号！|Пятый игрок — румяный бочок!|是活力滿滿的五號糕點！
+Full of tricks, it's player number six!|ワザがいっぱい、プレイヤー6！|Plein de malices, numéro six !|Pronto anche lui, il giocatore sei!|Voller Tricks - Spieler 6!|No lo pilléis, ¡es el jugador seis!|재주가 넘치는, 플레이어 6이에요!|花样百出，当属六号！|Шестой игрок — хитрый прыжок!|是花樣百出的六號糕點！
+Sent from heaven, it's player number seven!|天からのおくりもの、プレイヤー7！|Il est chouette, numéro sept !|Dolce come le fette, ecco il giocatore sette!|Vom Himmel geblieben - Spieler 7!|Siempre se mete, ¡es el jugador siete!|하늘이 보낸, 플레이어 7이에요!|从天而降，当属七号！|Седьмой игрок — небесный цветок!|是從天而降的七號糕點！
+Fashionably late, it's player number eight!|おくれて登場、プレイヤー8！|Toujours en fuite, numéro huit !|Arriva di botto, il giocatore otto!|Kommt spät in der Nacht - Spieler 8!|Llega tarde pero pocho, ¡es el jugador ocho!|멋지게 늦은, 플레이어 8이에요!|姗姗来迟，当属八号！|Восьмой игрок — опоздал на часок!|是姍姍來遲的八號糕點！
+Looking so fine, it's player number nine!|今日もかっこいい、プレイヤー9！|Tout beau, tout neuf, numéro neuf !|Fresco e nuovo, ecco il giocatore nove!|Kann sich gut freu'n - Spieler 9!|Mirad cómo se mueve, ¡es el jugador nueve!|오늘도 멋진, 플레이어 9예요!|光彩照人，当属九号！|Девятый игрок — нарядный пирог!|是光彩照人的九號糕點！
+Let's hear it again for player number ten!|もう一度はくしゅを、プレイヤー10！|Voilà mon complice, numéro dix !|Un dolce coi fiocchi e i ceci, il giocatore dieci!|Zuletzt noch zu seh'n - Spieler 10!|Ya lo veis otra vez, ¡es el jugador diez!|마지막 주인공, 플레이어 10이에요!|十全十美，当属十号！|Десятый игрок — последний кусок!|是十全十美的十號糕點！
+[I]
+fase1|リズムで切れ！|Coupe en rythme !|Taglia a ritmo!|Im Takt schneiden!|¡Corta al ritmo!|박자에 맞춰!|跟着节拍切！|Руби в ритм!|跟著節拍切！
+fase2|もっと速く！|Plus vite !|Più veloce!|Schneller!|¡Más rápido!|더 빠르게!|再快点！|Быстрее!|再快點！
+fase3|みんなで！|Tous ensemble !|Tutti insieme!|Alle zusammen!|¡Todos juntos!|다 함께!|大家一起！|Все вместе!|大家一起！
+fim|おいしい！|Délicieux !|Delizioso!|Köstlich!|¡Delicioso!|맛있어요!|真美味！|Вкуснотища!|真美味！
+fase_um|ハトが来た！|Voilà le pigeon !|Arriva il piccione!|Die Taube kommt!|¡Llega la paloma!|비둘기 등장!|鸽子来了！|Голубь летит!|鴿子來了！
+fase_dois|ハトが怒った！|Il est en colère !|Si è arrabbiato!|Jetzt ist sie sauer!|¡Se ha enfadado!|화가 났어요!|它生气了！|Он разозлился!|牠生氣了！
+vitoria|ハトをたおした！|Pigeon vaincu !|Piccione sconfitto!|Taube besiegt!|¡Paloma derrotada!|비둘기 격파!|打败鸽子！|Голубь повержен!|打敗鴿子！
+passe|炭をわたせ！|Refile le charbon !|Passa il carbone!|Kohle weitergeben!|¡Pasa el carbón!|숯을 넘겨요!|快传炭！|Передай уголёк!|快傳炭！
+dois|のこり2人！|Plus que deux !|Ne restano due!|Nur noch zwei!|¡Solo quedan dos!|두 명 남았어요!|只剩两人！|Осталось двое!|只剩兩人！
+brasa_fim|炎の生き残り！|Rescapé du feu !|Sopravvissuto!|Feuer überlebt!|¡A prueba de fuego!|불꽃 생존자!|烈火幸存者！|Огнеупорный!|烈火倖存者！
+rainha|女王が来た！|Voilà la reine !|Ecco la regina!|Die Königin kommt!|¡Llega la reina!|여왕 등장!|女王来了！|Королева здесь!|女王來了！
+enxame|最後の大群！|Dernier essaim !|Ultimo sciame!|Letzter Schwarm!|¡Último enjambre!|마지막 벌 떼!|最后一群！|Последний рой!|最後一群！
+pegou|女王をたおした！|Reine vaincue !|Regina sconfitta!|Königin besiegt!|¡Reina derrotada!|여왕 격파!|打败女王！|Королева повержена!|打敗女王！
+dez|のこり10秒！|10 secondes !|Ultimi 10 secondi!|Noch 10 Sekunden!|¡Últimos 10 segundos!|10초 남았어요!|最后10秒！|10 секунд!|最後10秒！
+corte|食べ物が来たら「攻撃」を押そう|Appuie sur ATTAQUE quand l'aliment arrive|Premi ATTACCO quando arriva il cibo|Drücke ANGRIFF, wenn das Essen da ist|Pulsa ATAQUE cuando llegue la comida|음식이 앞에 오면 공격 버튼을 누르세요|食物到面前时按攻击键|Жми АТАКУ, когда еда рядом|食物到面前時按攻擊鍵
+perfeito|最高！|Super !|Ottimo!|Super!|¡Genial!|최고!|完美！|Супер!|完美！
+bom|いいね！|Bien !|Bene!|Gut!|¡Bien!|좋아요!|不错！|Хорошо!|不錯！
+ops|ミス！|Raté !|Ops!|Daneben!|¡Fallo!|실수!|失误！|Мимо!|失誤！
+tostou|こげた！|Grillé !|Tostato!|Verbrannt!|¡Tostado!|탔어요!|烤焦了！|Сгорел!|烤焦了！
+pombao|ハトのボス|Pigeon en chef|Piccione Boss|Taubenboss|Jefe Paloma|비둘기 대장|鸽子大王|Босс-голубь|鴿子大王
+postura|バランス|Équilibre|Equilibrio|Balance|Equilibrio|균형|平衡|Баланс|平衡
+pimenta|なんでも投げつけよう！|Jetez tout sur lui !|Tirategli tutto!|Bewerft sie mit allem!|¡Tiradle de todo!|뭐든지 던지세요!|把东西都扔向它！|Кидайте всё в него!|把東西都丟向牠！
+bate|目を回した！ みんなでたたけ！|Il est sonné ! Frappez !|È stordito! Colpite tutti!|Sie ist benommen! Alle drauf!|¡Está mareada! ¡Dadle todos!|어지러워해요! 모두 때리세요!|它晕了！一起打！|Он оглушён! Бейте все!|牠暈了！一起打！
+desvie|攻撃をよけよう！|Esquivez les attaques !|Schivate gli attacchi!|Weicht den Angriffen aus!|¡Esquivad los ataques!|공격을 피하세요!|躲开攻击！|Уклоняйтесь от атак!|躲開攻擊！
+botoes|半分ずつスリングショットへ！|La moitié sur chaque lance-pierre !|Metà squadra per ogni fionda!|Je eine Hälfte an jede Schleuder!|¡La mitad en cada tirachinas!|새총마다 절반씩!|两个弹弓各站一半人！|По половине к каждой рогатке!|兩個彈弓各站一半人！
+puxem|みんなで引っぱれ！|Tirez ensemble !|Tirate insieme!|Zieht zusammen!|¡Tirad juntos!|함께 당기세요!|一起拉！|Тяните вместе!|一起拉！
+vento|急げ！ 風が来るぞ！|Vite ! Il va souffler !|Presto! Sta per soffiare!|Schnell! Sie pustet gleich!|¡Rápido! ¡Va a soplar!|서둘러요! 바람이 불어요!|快！它要吹风了！|Скорее! Сейчас дунет!|快！牠要吹風了！
+morango|イチゴ|Fraise|Fragola|Erdbeere|Fresa|딸기|草莓|Клубника|草莓
+mirtilo|ブルーベリー|Myrtille|Mirtillo|Blaubeere|Arándano|블루베리|蓝莓|Черника|藍莓
+titulo|チーム戦！|En équipe !|A squadre!|Im Team!|¡En equipos!|팀전!|组队！|Командами!|組隊！
+sorteio|チーム分け中|Tirage des équipes|Sorteggio squadre|Teams werden gelost|Sorteando equipos|팀 추첨 중|正在分组|Делимся на команды|正在分組
+emjogo|プレイ中|en jeu|in gioco|im Spiel|en juego|플레이 중|场上|в игре|場上
+c_otimo|最高|super|ottimo|super|genial|최고|完美|супер|完美
+c_bom|いいね|bien|bene|gut|bien|좋음|不错|норм|不錯
+c_erro|ミス|raté|errore|daneben|fallo|실수|失误|мимо|失誤
+p1|攻撃ボタン\n長押しでためる|Maintiens attaque\npour remplir|Tieni attacco\nper riempire|Angriff halten\nzum Füllen|Mantén ataque\npara llenar|공격을 길게 눌러\n채우세요|按住攻击键\n装满|Держи атаку,\nчтобы наполнить|按住攻擊鍵\n裝滿
+p2|放してぬる：\n歩くだけではダメ|Relâche pour peindre :\nmarcher ne suffit pas|Rilascia per dipingere:\ncamminare non basta|Loslassen zum Malen:\nLaufen reicht nicht|Suelta para pintar:\ncaminar no basta|떼면 칠해져요:\n걷기만 하면 안 돼요|松开就能涂色：\n走路可不行|Отпусти и крась:\nходить мало|放開就能塗色：\n走路可不行
+p3|ほかの人をたたいて\n気絶させよう|Frappe les autres\npour les assommer|Colpisci gli altri\nper stordirli|Schlag die anderen,\num sie zu betäuben|Golpea a los demás\npara aturdirlos|다른 케이크를 때려\n기절시키세요|打其他人\n让他们眩晕|Бей других,\nчтобы оглушить|打其他人\n讓他們暈眩
+b1|炭は近くの人に\nくっつく|Le charbon colle\nà ceux d'à côté|Il carbone si attacca\na chi è vicino|Kohle klebt an allen\nin der Nähe|El carbón se pega\na quien esté cerca|숯은 가까운 상대에게\n달라붙어요|炭会粘上\n旁边的人|Уголёк липнет\nк соседям|炭會黏上\n旁邊的人
+b2|長押しして放すと\n投げられる|Maintiens et relâche\npour le lancer|Tieni premuto e rilascia\nper lanciarlo|Halten und loslassen,\num sie zu werfen|Mantén y suelta\npara lanzarlo|길게 눌렀다 떼면\n던질 수 있어요|按住再松开\n扔给别人|Держи и отпусти,\nчтобы бросить|按住再放開\n丟給別人
+b3|合計10秒で\nこげてしまう！|Dix secondes en tout ?\nGrillé !|Dieci secondi in tutto?\nTostato!|Zehn Sekunden insgesamt?\nVerbrannt!|¿Diez segundos en total?\n¡Tostado!|모두 합쳐 10초면\n타버려요!|累计十秒\n就烤焦了！|Всего десять секунд —\nи ты сгорел!|累計十秒\n就烤焦了！
+c1|ハトになんでも\n投げつけよう|Jetez tout\nsur le pigeon|Tirate tutto\nal piccione|Werft alles\nauf die Taube|Tiradle de todo\na la paloma|비둘기에게\n뭐든지 던지세요|把东西都\n扔向鸽子|Кидайте всё\nв голубя|把東西都\n丟向鴿子
+c2|目を回したら\nみんなでたたこう！|Il est sonné ?\nFrappez tous !|È stordito?\nColpite tutti!|Ist sie benommen?\nAlle drauf!|¿Está mareada?\n¡Dadle todos!|어지러워하면\n모두 때리세요!|它晕了？\n大家一起打！|Оглушён?\nБейте все!|牠暈了？\n大家一起打！
+c3|半分ずつ\nスリングショットへ|La moitié de l'équipe\nsur chaque lance-pierre|Metà squadra\nper ogni fionda|Je eine Hälfte\nan jede Schleuder|Medio equipo\nen cada tirachinas|새총마다\n절반씩|两个弹弓\n各站一半人|По половине\nк каждой рогатке|兩個彈弓\n各站一半人
+f1|シェフがクロスを\nどんどん速く引く|Le chef tire la nappe\nde plus en plus vite|Lo chef tira la tovaglia\nsempre più veloce|Der Koch zieht das Tuch\nimmer schneller|El chef tira del mantel\ncada vez más rápido|요리사가 식탁보를\n점점 빨리 당겨요|厨师拉桌布\n越拉越快|Повар тянет скатерть\nвсё быстрее|廚師拉桌布\n越拉越快
+f2|走って食べ物を\nよけよう|Cours et esquive\nla nourriture|Corri e schiva\nil cibo|Lauf und weich\ndem Essen aus|Corre y esquiva\nla comida|달리면서 음식을\n피하세요|边跑边\n躲开食物|Беги и уклоняйся\nот еды|邊跑邊\n躲開食物
+f3|Xから離れて：\nフォークが来る！|Quitte le X :\nla fourchette arrive !|Via dalla X:\narriva la forchetta!|Weg vom X:\nDie Gabel kommt!|Sal de la X:\n¡viene el tenedor!|X에서 벗어나세요:\n포크가 와요!|快离开X：\n叉子来了！|Прочь с X:\nлетит вилка!|快離開X：\n叉子來了！
+r1|食べ物がリズムに\n合わせて落ちてくる|La nourriture tombe\nen rythme|Il cibo cade\na ritmo|Das Essen fällt\nim Takt|La comida cae\nal ritmo|음식이 박자에 맞춰\n떨어져요|食物跟着\n节拍落下|Еда падает\nв ритм|食物跟著\n節拍落下
+r2|目の前に来たら\n攻撃！|Attaque quand elle est\ndevant toi|Attacca quando\nè davanti a te|Greif an, wenn es\nvor dir ist|Ataca cuando esté\ndelante de ti|앞에 오면\n공격하세요|到你面前时\n攻击|Атакуй, когда она\nперед тобой|到你面前時\n攻擊
+r3|タイミングが合うほど\n高得点！|Meilleur timing,\nplus de points !|Più preciso sei,\npiù punti fai!|Je besser das Timing,\ndesto mehr Punkte!|¡Más precisión,\nmás puntos!|박자가 정확할수록\n점수가 높아요!|时机越准\n得分越高！|Чем точнее,\nтем больше очков!|時機越準\n得分越高！

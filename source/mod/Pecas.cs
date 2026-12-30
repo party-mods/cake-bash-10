@@ -21,20 +21,40 @@ public static class CB10Pecas
         return b;
     }
     public static int Int(Stream s) { var b = Bytes(s, 4); return b[0] | b[1] << 8 | b[2] << 16 | b[3] << 24; }
-    static float[] Reais(Stream s, int n) { var b = Bytes(s, n * 4); var f = new float[n]; Buffer.BlockCopy(b, 0, f, 0, n * 4); return f; }
+    public static float[] Reais(Stream s, int n) { var b = Bytes(s, n * 4); var f = new float[n]; Buffer.BlockCopy(b, 0, f, 0, n * 4); return f; }
     static int[] Ints(Stream s, int n) { var b = Bytes(s, n * 4); var f = new int[n]; Buffer.BlockCopy(b, 0, f, 0, n * 4); return f; }
     public static string Txt(Stream s) { int n = Int(s); var b = Bytes(s, n); string r = ""; for (int i = 0; i < n; i++) r += (char)b[i]; return r; }
     static Vector3[] V3(float[] f) { var v = new Vector3[f.Length / 3]; for (int i = 0; i < v.Length; i++) v[i] = new Vector3(f[i * 3], f[i * 3 + 1], f[i * 3 + 2]); return v; }
     static Vector2[] V2(float[] f) { var v = new Vector2[f.Length / 2]; for (int i = 0; i < v.Length; i++) v[i] = new Vector2(f[i * 2], f[i * 2 + 1]); return v; }
 
-    // letreiros em ingles (ingles.dat), com os mesmos nomes dos originais em portugues
-    static readonly Dictionary<string, Texture2D> letrasPt = new Dictionary<string, Texture2D>(), letrasEn = new Dictionary<string, Texture2D>();
-    static bool lendoIngles, leuIngles;
+    // letreiros do idioma do jogo, com os mesmos nomes dos originais em portugues; so um idioma fica na memoria
+    static readonly Dictionary<string, Texture2D> letrasPt = new Dictionary<string, Texture2D>(), letras = new Dictionary<string, Texture2D>();
+    static string lido = "";
     static void Idioma()
     {
-        bool pt = CB10.Portugues;
-        if (!pt && !leuIngles) { leuIngles = lendoIngles = true; try { Ler("ingles.dat"); Ler("ingles2.dat"); Ler("ingles3.dat"); } catch (Exception e) { CB10.Aviso("ingles.dat: " + e.Message); } lendoIngles = false; }
-        foreach (var x in letrasEn) { Texture2D o; if (letrasPt.TryGetValue(x.Key, out o)) tex[x.Key] = pt ? o : x.Value; }
+        string cod = CB10.Cod;
+        if (cod != "pt" && cod != lido)
+        {
+            var velhas = new List<Texture2D>(letras.Values); letras.Clear(); lido = cod;
+            try { foreach (var m in CB10Letras.Ler("letras_" + cod + ".dat", null)) letras[m.nome] = Textura(m.w, m.h, m.b, false); CB10.Aviso("letreiros: " + cod + ", " + letras.Count); }
+            catch (Exception e) { CB10.Aviso("letreiros " + cod + ": " + e.Message); }
+            foreach (var x in letrasPt) tex[x.Key] = x.Value;
+            foreach (var t in velhas) UnityEngine.Object.Destroy(t);
+        }
+        foreach (var x in letrasPt) { Texture2D o; tex[x.Key] = cod != "pt" && letras.TryGetValue(x.Key, out o) ? o : x.Value; }
+    }
+    static Texture2D Textura(int w, int h, byte[] b, bool rel)
+    {
+        var c = new Color[w * h];
+        if (rel) for (int i = 0; i < c.Length; i++) c[i] = new Color(1, b[i * 2 + 1] / 255f, 1, b[i * 2] / 255f);
+        else for (int i = 0; i < c.Length; i++) c[i] = new Color(b[i * 4] / 255f, b[i * 4 + 1] / 255f, b[i * 4 + 2] / 255f, b[i * 4 + 3] / 255f);
+        var t = new Texture2D(w, h, TextureFormat.RGBA32, true, rel);
+        t.SetPixels(c);
+        t.Apply();
+        t.wrapMode = TextureWrapMode.Repeat;
+        t.anisoLevel = 4;
+        UnityEngine.Object.DontDestroyOnLoad(t);
+        return t;
     }
     public static void Carregar()
     {
@@ -55,17 +75,7 @@ public static class CB10Pecas
                 int w = Int(s), h = Int(s);
                 // "_n" = relevo, so x e y; o jogo espera x no canal alfa e y no verde
                 bool rel = nome.EndsWith("_n");
-                var b = Bytes(s, w * h * (rel ? 2 : 4));
-                var c = new Color[w * h];
-                if (rel) for (int i = 0; i < c.Length; i++) c[i] = new Color(1, b[i * 2 + 1] / 255f, 1, b[i * 2] / 255f);
-                else for (int i = 0; i < c.Length; i++) c[i] = new Color(b[i * 4] / 255f, b[i * 4 + 1] / 255f, b[i * 4 + 2] / 255f, b[i * 4 + 3] / 255f);
-                var t = new Texture2D(w, h, TextureFormat.RGBA32, true, rel);
-                t.SetPixels(c);
-                t.Apply();
-                t.wrapMode = TextureWrapMode.Repeat;
-                t.anisoLevel = 4;
-                UnityEngine.Object.DontDestroyOnLoad(t);
-                if (lendoIngles) { letrasEn[nome] = t; continue; }
+                var t = Textura(w, h, Bytes(s, w * h * (rel ? 2 : 4)), rel);
                 if (nome.StartsWith("t_") || nome.StartsWith("d_") || nome.StartsWith("eq_") || nome == "ph_moldura" || nome == "cartao") letrasPt[nome] = t;
                 tex[nome] = t;
             }

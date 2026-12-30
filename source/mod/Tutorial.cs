@@ -49,25 +49,16 @@ public static class CB10Tutorial
     // cada quadro e lido so quando aparece
     public static Texture2D Quadro(string id)
     {
-        Texture2D t;
-        if (feitas.TryGetValue(id, out t) && t != null) return t;
-        using (Stream s = new FileStream(Application.streamingAssetsPath + "/CakeBash10/" + (CB10.Portugues ? "tutorial.dat" : "tutorial_en.dat"), FileMode.Open, FileAccess.Read))
+        string cod = CB10.Cod, k = cod + id; Texture2D t;
+        if (feitas.TryGetValue(k, out t) && t != null) return t;
+        foreach (var m in CB10Letras.Ler("tutorial_" + cod + ".dat", id))
         {
-            int n = Int(s), w = Int(s), h = Int(s);
-            for (int i = 0; i < n; i++)
-            {
-                var b = Ler(s, 16); string q = ""; foreach (var x in b) if (x != 32) q += (char)x;
-                if (q != id) { s.Seek(w * h, SeekOrigin.Current); continue; }
-                b = Ler(s, w * h); var c = new Color[w * h];
-                for (int k = 0; k < c.Length; k++) c[k] = new Color(1, 1, 1, b[k] / 255f);
-                t = new Texture2D(w, h, TextureFormat.RGBA32, false); t.SetPixels(c); t.Apply(); t.wrapMode = TextureWrapMode.Clamp;
-                feitas[id] = t; return t;
-            }
+            var c = new Color[m.w * m.h]; for (int i = 0; i < c.Length; i++) c[i] = new Color(1, 1, 1, m.b[i] / 255f);
+            t = new Texture2D(m.w, m.h, TextureFormat.RGBA32, false); t.SetPixels(c); t.Apply(); t.wrapMode = TextureWrapMode.Clamp;
+            feitas[k] = t; return t;
         }
         return null;
     }
-    static byte[] Ler(Stream s, int n) { var b = new byte[n]; for (int k = 0; k < n;) { int r = s.Read(b, k, n - k); if (r <= 0) throw new Exception("tutorial.dat curto"); k += r; } return b; }
-    static int Int(Stream s) { var b = Ler(s, 4); return b[0] | b[1] << 8 | b[2] << 16 | b[3] << 24; }
 }
 
 // dois quadros se alternam, como o rabisco tremido dos desenhos do jogo

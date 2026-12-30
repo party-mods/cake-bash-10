@@ -1,5 +1,5 @@
 # Cake Bash 10 - options (close the game before editing)
-# language: auto (Portuguese if the game is in Portuguese, English otherwise), en or pt
+# language: auto (follows the game), or en, pt, fr, it, de, es, ja, ko, zh_cn, zh_tw, ru
 language=auto
 # players: 4 to 10
 players=10

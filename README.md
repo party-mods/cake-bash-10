@@ -63,7 +63,7 @@ Windows may show a blue "unknown publisher" warning because the file is not sign
     - **Flan:** Flan, Chocolate, Coconut & Açaí, Strawberry, Sundae Flan, Meow Flan, Frankenflan
     - **Swiss Roll:** Swiss Roll, Chocolate, Matcha, Red Velvet, Yule Roll, Snail Roll, Pumpkin Roll
 12. **Tournament:** an extra boss round before the final, a bigger shop, and a final that introduces every player.
-13. **English and Portuguese.** Portuguese if the game is in Portuguese, English for any other language.
+13. **Every language of the game:** English, French, Italian, German, Spanish, Brazilian Portuguese, Japanese, Korean, Russian, Simplified and Traditional Chinese. The mod follows the language set in the game. The translations were made with the help of AI and not reviewed by native speakers, so corrections are very welcome: [open an issue](../../issues/new) or see [the texts](source/languages/translations.txt).
 
 ## Options
 
@@ -73,6 +73,7 @@ Edit `CakeBash10.txt` in the game folder (players, teams, sizes, music sync, lan
 
 - Made for local play. Online play is not supported with the mod.
 - A Steam update or *Verify integrity* removes it. Run the installer again.
+- When it opens, the installer checks this page for a newer version and updates itself. It sends nothing about your PC.
 - If something breaks, open an issue and attach `CakeBash10_registro.txt` from the game folder.
 
 ## Contributing
@@ -131,7 +132,7 @@ Para tirar, abra de novo e clique em **Remover o mod**. Se o Windows avisar que 
     - **Pudim:** Pudim, Chocolate, Coco e Açaí, Morango, Pudim de Domingo, Pudim Miau, Frankpudim
     - **Rocambole:** Rocambole, Chocolate, Matcha, Red Velvet, Rocanatal, Caracambole, Rocabóbora
 12. Torneio com fase extra do chefão, loja maior e final que apresenta todos.
-13. Português e inglês, conforme o idioma do jogo.
+13. **Todos os 11 idiomas do jogo:** português, inglês, francês, italiano, alemão, espanhol, japonês, coreano, russo e os dois chineses. O mod segue o idioma do jogo. As traduções foram feitas com ajuda de IA, sem revisão de falantes nativos.
 
 As opções ficam em `CakeBash10.txt`, na pasta do jogo.
 

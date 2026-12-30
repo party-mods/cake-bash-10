@@ -13,7 +13,7 @@ using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Cake Bash 10 installer")]
 [assembly: AssemblyDescription("Unofficial fan mod for Cake Bash")]
-[assembly: AssemblyVersion("0.90.0.0")]
+[assembly: AssemblyVersion("1.0.0.0")]
 
 // The installer never carries the game's code: it patches the DLLs of the copy installed on this PC.
 static class Nucleo
@@ -69,6 +69,8 @@ static class Nucleo
                 diz(L("Preparando os arquivos do jogo...", "Patching your game files..."));
                 if (Patcher.Rodar(new[] { guarda, dll, saida, man }) != 0) throw new Exception(L("O ajuste do jogo falhou. Nada foi mudado.", "Patching failed. Nothing was changed."));
                 string alvo = Path.Combine(str, "CakeBash10"); Directory.CreateDirectory(alvo);
+                // arquivos de versoes antigas que nao sao mais usados
+                foreach (var v in new[] { "ingles.dat", "ingles2.dat", "ingles3.dat", "tutorial.dat" }) { string x = Path.Combine(alvo, v); if (File.Exists(x)) File.Delete(x); }
                 int i = 0;
                 foreach (var e in z.Entries)
                 {
@@ -105,7 +107,7 @@ class Janela : Form
     {
         Text = "Cake Bash 10"; ClientSize = new Size(560, 270); FormBorderStyle = FormBorderStyle.FixedSingle; MaximizeBox = false; StartPosition = FormStartPosition.CenterScreen; Font = new Font("Segoe UI", 10); BackColor = Color.FromArgb(255, 240, 248);
         var t = new Label { Text = "Cake Bash 10", Font = new Font("Segoe UI", 20, FontStyle.Bold), ForeColor = Color.FromArgb(139, 79, 184), Location = new Point(18, 12), AutoSize = true };
-        var d = new Label { Text = Nucleo.L("Mod de fã, não oficial. Até 10 jogadores, 6 modos novos e 3 doces novos.", "Unofficial fan mod. Up to 10 players, 6 new modes and 3 new cakes."), Location = new Point(22, 58), Size = new Size(520, 24) };
+        var d = new Label { Text = Nucleo.L("Mod de fã, não oficial. Até 10 jogadores, 6 modos e 3 doces novos, em 11 idiomas.", "Unofficial fan mod. Up to 10 players, 6 new modes and 3 new cakes, in 11 languages."), Location = new Point(22, 58), Size = new Size(520, 24) };
         var p = new Label { Text = Nucleo.L("Pasta do jogo:", "Game folder:"), Location = new Point(22, 92), AutoSize = true };
         pasta.SetBounds(24, 116, 410, 26); pasta.Text = Nucleo.Achar();
         achar.SetBounds(442, 115, 96, 28); achar.Text = Nucleo.L("Procurar", "Browse"); achar.Click += delegate { using (var f = new FolderBrowserDialog()) if (f.ShowDialog(this) == DialogResult.OK) pasta.Text = f.SelectedPath; };
@@ -113,6 +115,7 @@ class Janela : Form
         tirar.SetBounds(288, 160, 250, 44); tirar.Text = Nucleo.L("Remover o mod", "Uninstall"); tirar.FlatStyle = FlatStyle.Flat; tirar.Click += delegate { Rodar(Nucleo.Remover); };
         estado.SetBounds(24, 218, 514, 40); estado.Text = pasta.Text == "" ? Nucleo.L("Não achei o jogo sozinho: clique em Procurar.", "Could not find the game: click Browse.") : "";
         Controls.AddRange(new Control[] { t, d, p, pasta, achar, por, tirar, estado });
+        Shown += delegate { Updater.Start(this, "cake-bash-10", "CakeBash10-Installer.exe", Nucleo.Pt, () => por.Enabled, m => { por.Enabled = tirar.Enabled = achar.Enabled = m == null; estado.Text = m ?? ""; }); };
     }
     void Rodar(Action<string, Action<string>> o)
     {

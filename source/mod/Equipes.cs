@@ -274,7 +274,7 @@ public static class CB10Times
             // numa linha so: quebrado em duas ele caia em cima das faixas
             m.m_WinnerText.enableAutoSizing = false; m.m_WinnerText.fontSize = 104; m.m_WinnerText.enableWordWrapping = false;
             ((RectTransform)m.m_WinnerText.transform).sizeDelta = new Vector2(1400, 150);
-            m.m_WinnerText.text = CB10.L("Time " + nome[venceu] + " venceu!", "Team " + (venceu == 0 ? "Strawberry" : "Blueberry") + " wins!");
+            m.m_WinnerText.text = CB10.L("Time " + nome[venceu] + " venceu!", venceu == 0 ? "Team Strawberry wins!" : "Team Blueberry wins!");
             m.m_WinnerText.color = cor[venceu];
             venceu = -1;
         }
@@ -313,6 +313,7 @@ public class CB10OpcaoEquipes : MonoBehaviour
         }
         catch (Exception e) { CB10.Aviso("Equipes: opcao nas receitas: " + e); }
     }
+    void OnEnable() { Escrever(); }      // o idioma pode ter mudado nas opcoes
     void Escrever()
     {
         if (texto == null) return;

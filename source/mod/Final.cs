@@ -8,7 +8,7 @@ using UnityEngine;
 public class CB10Apresenta : MonoBehaviour
 {
     public static CB10Apresenta agora; public static bool extra; static bool meu; static WwiseEventList sons;
-    static string[] falas { get { return CB10.Portugues ? falasPt : falasEn; } }
+    static string[] falas { get { var r = new string[falasEn.Length]; for (int i = 0; i < r.Length; i++) r[i] = CB10.L(falasPt[i], falasEn[i]); return r; } }
     static readonly string[] falasEn = { "Look alive, it's player number five!", "Full of tricks, it's player number six!", "Sent from heaven, it's player number seven!", "Fashionably late, it's player number eight!", "Looking so fine, it's player number nine!", "Let's hear it again for player number ten!" };
     static readonly string[] falasPt = { "Já chega com afinco, é o jogador número cinco!", "Chegou a sua vez, é o jogador número seis!", "Ninguém se mete com o jogador número sete!", "Veio todo afoito, é o jogador número oito!", "Olha como se move, é o jogador número nove!", "Da cabeça aos pés, é o jogador número dez!" };
     const float Inicio = 17.6f, Trecho = 5, Salto = .51f, Fim = 4.9f;

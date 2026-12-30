@@ -23,7 +23,7 @@ public static class CB10
         try
         {
             pasta = Application.dataPath + "/../";
-            try { using (var w = new StreamWriter(pasta + "CakeBash10_registro.txt", false)) w.WriteLine("Cake Bash 10 - versao 89"); } catch (Exception) { }
+            try { using (var w = new StreamWriter(pasta + "CakeBash10_registro.txt", false)) w.WriteLine("Cake Bash 10 - versao 100 (1.0)"); } catch (Exception) { }
             string cfg = pasta + "CakeBash10.txt";
             if (File.Exists(cfg))
                 using (var r = new StreamReader(cfg))
@@ -49,9 +49,19 @@ public static class CB10
         catch (Exception e) { Erro("Preparar", e); }
     }
     static readonly Dictionary<string, string> opcoes = new Dictionary<string, string>();
-    // portugues se o jogo estiver em portugues; em qualquer outro idioma, ingles
-    public static bool Portugues { get { string f = Opcao("idioma", "auto"); if (f != "auto") return f == "pt"; try { return !Singleton<GameSystemsManager>.Exists || Singleton<GameSystemsManager>.Instance.GetGameLanguage() == Language.Portuguese; } catch (Exception) { return false; } } }
-    public static string L(string pt, string en) { return Portugues ? pt : en; }
+    // o idioma do jogo, ou o escolhido no arquivo de opcoes
+    static readonly string[] codigos = { "en", "ja", "fr", "it", "de", "es", "pt", "ko", "zh_cn", "ru", "zh_tw" };
+    public static string Cod
+    {
+        get
+        {
+            string f = Opcao("idioma", "auto").Replace('-', '_').ToLower(); if (Array.IndexOf(codigos, f) >= 0) return f;
+            try { int k = Singleton<GameSystemsManager>.Exists ? (int)Singleton<GameSystemsManager>.Instance.GetGameLanguage() : 6; return k >= 0 && k < codigos.Length ? codigos[k] : "en"; } catch (Exception) { return "en"; }
+        }
+    }
+    public static bool Portugues { get { return Cod == "pt"; } }
+    static string Em(string cod, string pt, string en) { return cod == "pt" ? pt : cod == "en" ? en : CB10Idiomas.Em(cod, en); }
+    public static string L(string pt, string en) { return Em(Cod, pt, en); }
     // o arquivo de opcoes aceita os nomes em ingles tambem
     static readonly string[] chaves = { "language", "idioma", "players", "jogadores", "teams", "equipes", "unlock_all", "liberar", "more_space", "espaco", "map_size", "mapa", "beat_delay", "ritmo_atraso", "beat_image", "ritmo_imagem", "pigeon_boss", "chefao", "paint_items", "pinta_itens", "original_wasps", "vespas_original", "paint_walking", "pinta_andando" };
     static readonly string[] valores = { "yes", "sim", "no", "nao", "never", "nunca", "always", "sempre", "tournament", "torneio" };
@@ -133,7 +143,8 @@ public static class CB10
     static int Texto(LocalisationDatabase db, ref int id, string pt, string t)
     {
         id++;
-        db.m_ElementList.Add(new LocalisationText { UniqueID = id, Name = "CB10_" + id, EnglishText = t, JapaneseText = t, FrenchText = t, ItalianText = t, GermanText = t, SpanishText = t, PortugueseText = Opcao("idioma", "auto") == "en" ? t : pt, KoreanText = t, SimplifiedChineseText = t, RussianText = t, TraditionalChineseText = t });
+        string f = Opcao("idioma", "auto"); Func<string, string> q = c => Em(f == "auto" ? c : Cod, pt, t);
+        db.m_ElementList.Add(new LocalisationText { UniqueID = id, Name = "CB10_" + id, EnglishText = q("en"), JapaneseText = q("ja"), FrenchText = q("fr"), ItalianText = q("it"), GermanText = q("de"), SpanishText = q("es"), PortugueseText = q("pt"), KoreanText = q("ko"), SimplifiedChineseText = q("zh_cn"), RussianText = q("ru"), TraditionalChineseText = q("zh_tw") });
         return id;
     }
     static Sprite Icone(AssetBundle b, string n)
@@ -183,7 +194,7 @@ public static class CB10
             var db = GameSystemSingleton<CakeCharacterDatabase>.Instance;
             var tx = GameSystemSingleton<LocalisationDatabase>.Instance;
             if (db == null || tx == null || db.m_ElementList.Count == 0) { Log("doces: cadastro ainda nao carregado"); return; }
-            docesProntos = true;
+            docesProntos = true; CB10Fonte.Por();
             foreach (var x in tx.m_ElementList)
             {
                 string s = x.PortugueseText;
@@ -610,13 +621,16 @@ else
         int uid = 0;
         foreach (var e in db.m_ElementList) if (e.UniqueID > uid) uid = e.UniqueID;
         int nome = Par(tx, ref tid, titulo), desc = Par(tx, ref tid, texto);
+        // no cartao da tela de modos o japones nao tem espacos para quebrar a linha no lugar certo
+        int cartaz = Par(tx, ref tid, titulo); var ct = tx.m_ElementList[tx.m_ElementList.Count - 1];
+        foreach (var q in new[] { "ぜんぶ|ぬっちゃえ！", "アツアツ・|パニック", "シェフから|逃げろ！", "リズム|キッチン" }) if (ct.JapaneseText == q.Replace("|", "")) ct.JapaneseText = q.Replace('|', '\n'); if (ct.GermanText == "Wespenkönigin") ct.GermanText = "Wespen-\nkönigin";
         var g = new GameModeInfo
         {
             UniqueID = uid + 1, Name = id, Enabled = true, Type = tipo, GameModeMap = mapa, GameModeClassName = id + "GameMode",
             PlayerPrefab = b.PlayerPrefab, PlayerAnimatorController = b.PlayerAnimatorController, TutorialScreen = null,
             EndScreenScoreDisplayType = placar, IsAvailableInMenus = true, IsAvailableForRandom = true, IsAvailableForTournament = true,
             UseTimer = tempo > 0, TimerDuration = tempo, StartsUnlocked = true, AchievementToUnlock = -1,
-            DisplayName = nome, DisplayNameLevelSelect = nome, DisplayNameTournamentDisplay = nome, GameModeDescription = desc, GameModeDescriptionCollectionMenu = desc, GameModeLockedDescription = desc,
+            DisplayName = nome, DisplayNameLevelSelect = cartaz, DisplayNameTournamentDisplay = nome, GameModeDescription = desc, GameModeDescriptionCollectionMenu = desc, GameModeLockedDescription = desc,
             GameModeThumbnail = s, GameModeLockedThumbnail = s, VoteOptionImage = cartao,
             CountdownText = Par(tx, ref tid, largada), CountdownFinalSound = b.CountdownFinalSound, MatchEndText = b.MatchEndText, MatchEndSound = b.MatchEndSound
         };
@@ -631,7 +645,7 @@ else
     // a tela de modos e montada quando o jogo abre, antes dos nossos entrarem: aqui eles sao acrescentados
     public static void Faltantes(LevelSelectMenu m, List<GameModeThumbnail> a, List<GameModeThumbnail> b)
     {
-        Doces(); CB10OpcaoEquipes.Por(m);
+        Doces(); CB10Fonte.Por(); CB10OpcaoEquipes.Por(m);
         try
         {
             if (a == null || b == null) return;
@@ -953,7 +967,7 @@ else
     static void Empate(EndMatchMenu m, List<TastyPlayerInfo> v)
     {
         if (v == null || (UnityEngine.Object)m.m_WinnerText == null || v.Count < 4 || v.Count >= Sistema().GetPlayingPlayersCount()) return;
-        m.m_WinnerText.text = L("Empate entre " + v.Count + " jogadores!", v.Count + "-way tie!"); Log("tela final: empate entre " + v.Count);
+        m.m_WinnerText.text = L("Empate entre {0} jogadores!", "{0}-way tie!").Replace("{0}", v.Count.ToString()); Log("tela final: empate entre " + v.Count);
     }
     public static void Prato(AgentTreeData d) { CB10Equilibrio.Prato(d); }
     public static int[] Vagas() { return CB10Controles.Vagas(); }
